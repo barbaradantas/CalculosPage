@@ -1,0 +1,43 @@
+
+a{
+    font-weight:600 !important;
+}
+.active{
+    border-bottom: 2px solid rgb(170, 161, 161);
+}
+.section-one{
+    margin: 40px 0 0 20px;
+}
+.w-50{
+    margin-top: 30px !important;
+    margin: 0 auto;
+}
+.title-imc{
+    text-align: center;
+    margin-top: 50px;
+}
+
+thead{
+    background-color: rgb(212, 211, 208);
+}
+thead tr th{
+    text-align: center;
+}
+tbody tr td{
+    text-align: center;
+    padding-top: 20px;
+}
+.barbara{
+    color: red;
+    font-weight: 700;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 50px;
+}
+
+
+@media screen and (max-width:768px){
+    .table{
+        width: 100% !important;
+    }
+}
